@@ -1,6 +1,10 @@
-asfasf
-asfdas
-fasf
-asfadsf
-sadfas
-dfa
+ready your GitHub
+install gitcmd
+create and clone GitHub repo to the local system
+code in that
+git add .
+git commit -m "sadf"
+git push
+
+git config --global user.email "tprcode@gmail.com"
+git config --global user.name "abc"
